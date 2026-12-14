@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<dt-example table-type="html" order="3" framework="bootstrap6">
+
+<css lib="datatables fixedheader" />
+<js lib="datatables fixedheader">
+<![CDATA[
+new DataTable('#example', {
+	fixedHeader: true
+});
+]]>
+</js>
+
+<title lib="FixedHeader">Bootstrap 6</title>
+
+<info><![CDATA[
+
+This example shows FixedHeader being styled by the Bootstrap 6 CSS framework.
+
+]]></info>
+
+</dt-example>
